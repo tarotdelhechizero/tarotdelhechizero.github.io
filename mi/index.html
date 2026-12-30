@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es-AR"><head><meta charset="utf-8"><title>Tu espacio, Tarot del Hechicero</title>
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#3a0f1f;--hondo:#270813;--papel:#f8ead6;--tinta:var(--bg);--rosa:#f0a394;--medio:#7c2438;--linea:color-mix(in srgb,var(--rosa) 60%,var(--bg));--suave:color-mix(in srgb,var(--papel) 82%,var(--rosa))}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--papel);color-scheme:dark;font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cardo,Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(28px,4.4vw,38px)}h3{font-size:25px}
+p{margin:0;max-width:62ch}img{display:block;max-width:100%}
+.b{padding:clamp(32px,6vw,68px) max(5vw,18px)}.in{max-width:1000px;margin:auto}
+button,.bt{margin:4px 6px 4px 0;font:600 17px/1.25 Figtree,system-ui,sans-serif;min-height:50px;padding:13px 24px;border:0;border-radius:10px;background:var(--rosa);color:var(--hondo);cursor:pointer;text-decoration:none;display:inline-block;text-align:center}
+.ln{background:none;color:var(--papel);box-shadow:inset 0 0 0 1.5px var(--linea)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}[hidden]{display:none!important}
+nav{background:var(--hondo);display:flex;overflow-x:auto;padding:6px max(5vw,18px);gap:4px}
+nav a{flex:none;color:var(--suave);text-decoration:none;font-size:15px;padding:12px 12px;border-radius:8px}nav a[aria-current]{background:var(--medio);color:#fff}
+.c{display:block;border-radius:9px;overflow:hidden;box-shadow:0 14px 30px #14020999;aspect-ratio:420/719;width:100%;background:var(--papel)}.c img,.c svg{width:100%;height:100%;object-fit:cover;display:block}
+.chico{font-size:15px;color:var(--suave)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><symbol id="dorso" viewBox="0 0 210 360" preserveAspectRatio="none"><rect width="210" height="360" fill="#f8ead6"/><rect x="8" y="8" width="194" height="344" rx="5" fill="var(--medio)"/><rect x="16" y="16" width="178" height="328" rx="3" fill="none" stroke="var(--rosa)" stroke-width="1.5"/><g fill="none" stroke="var(--rosa)" stroke-width="1.3"><circle cx="105" cy="180" r="58"/><circle cx="105" cy="180" r="50"/><path d="M105 16V122M105 238V344M16 180H47M163 180H194M16 16L64 139M194 16L146 139M16 344L64 221M194 344L146 221"/></g><path d="M122 148a36 36 0 1 0 0 64a30 30 0 1 1 0-64z" fill="#f8ead6"/><circle cx="131" cy="180" r="5" fill="var(--rosa)"/></symbol></svg>
+<nav aria-label="Partes de la muestra" id="nav"></nav>
+
+<style>
+#doce{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:14px;margin-top:34px}
+#doce a{display:grid;grid-template-columns:84px minmax(0,1fr);gap:18px;align-items:center;padding:16px;border-radius:14px;color:#f8ead6;text-decoration:none;transition:transform .2s}#doce a:hover{transform:translateY(-4px)}#doce h3{font-size:27px}#doce p{font-size:15px;line-height:1.4;margin-top:6px}#doce .c{box-shadow:none;border-radius:6px}
+</style>
+<main id="v-temas"><section class="b" style="background:#1d1518"><div class="in"><h1 id="mt">Tu espacio</h1><p id="mp" style="margin-top:14px;font-size:19px"></p><div id="doce"></div></div></section></main>
+<style>
+#mesa{display:flex;justify-content:center;margin:clamp(26px,5vw,44px) 0;gap:clamp(10px,3vw,26px)}
+#mesa button{margin:0;padding:0;background:none;width:min(27vw,190px);border-radius:9px;transition:transform .25s}#mesa button:nth-child(1){transform:rotate(-5deg)}#mesa button:nth-child(3){transform:rotate(5deg)}#mesa button:hover{transform:translateY(-10px)}
+.sal{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:center;text-align:left}.sal p{font-size:19px;margin:16px 0}
+@media(max-width:640px){.sal{grid-template-columns:minmax(0,1fr)}.sal .c{width:200px;margin:auto}}
+.resto{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,2.4vw,24px);margin:26px 0}.resto span{display:block;margin-top:10px;font-size:15px;line-height:1.3;text-align:center}
+@media(max-width:480px){.resto span{font-size:13px}}
+</style>
+<main id="v-carta" hidden></main>
+
+<style>
+#v-venta .top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,60px);align-items:center}
+.ab{position:relative;height:clamp(290px,42vw,440px)}.ab .c{position:absolute;width:38%;max-width:180px;left:50%;top:14%;transform-origin:50% 120%}
+@media(max-width:720px){#v-venta .top{grid-template-columns:minmax(0,1fr)}.ab{order:-1;height:250px}.ab .c{width:112px}}
+.papel{background:var(--papel);color:var(--tinta)}.papel .chico{color:color-mix(in srgb,var(--bg) 78%,#fff)}
+.of{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px;margin-top:28px}.of>div{padding:24px;border-radius:14px;background:color-mix(in srgb,var(--papel) 88%,var(--medio));display:flex;flex-direction:column;gap:12px}.of>div.p{background:var(--medio);color:var(--papel)}.of b{font:400 42px/1 Cardo,serif}.of ul{margin:0 0 8px;padding-left:20px;flex:1}
+.of .bt{background:var(--bg);color:#fff}.of .p .bt{background:var(--rosa);color:var(--hondo)}
+details{border-top:1px solid var(--linea);padding:14px 0}summary{cursor:pointer;font-weight:600;min-height:28px}details p{margin-top:8px}
+</style>
+<main id="v-venta" hidden></main>
+
+<style>
+.cinco{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(6px,2vw,22px);margin-top:30px;align-items:start}.cinco button{margin:0;padding:0;background:none;border-radius:9px;color:var(--papel);font-weight:500;font-size:15px;min-height:0;transition:transform .25s}.cinco button:hover{transform:translateY(-6px)}.cinco span.t{display:block;margin-top:10px;line-height:1.3}
+@media(max-width:560px){.cinco span.t{font-size:13px}.cinco .c{border-radius:5px}}
+.lec{display:grid;grid-template-columns:110px minmax(0,1fr);gap:24px;padding:26px 0;border-top:1px solid color-mix(in srgb,var(--papel) 72%,var(--medio))}.lec .c{box-shadow:none}.lec p{margin-top:8px}@media(max-width:480px){.lec{grid-template-columns:74px minmax(0,1fr);gap:16px}}
+</style>
+<main id="v-tirada" hidden><section class="b"><div class="in"><h1 id="xn"></h1><p id="ti" style="margin-top:14px;font-size:19px"></p><div class="cinco" id="cinco"></div></div></section>
+<section class="b papel" id="lecs" hidden><div class="in"><div id="ll"></div><div id="fin" hidden><h2 style="margin:18px 0 12px">Para cerrar</h2><p>Leé las cinco de corrido, como si te las estuviera contando una amiga. Quedate con una sola frase, la que más te movió, y escribila a mano. Después hacé el primer paso. Solo ese.</p><p style="margin:24px 0 0"><button data-pdf="tirada" style="background:var(--medio);color:#fff">Descargar la guía en PDF</button> <button id="cp" style="background:var(--bg);color:#fff">Copiar mi lectura</button> <button id="nt" class="ln" style="color:var(--bg)">Hacer otra tirada</button></p></div></div></section></main>
+
+<style>
+#dd{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 34px}#dd button{margin:0;width:50px;padding:0;background:none;color:var(--papel);box-shadow:inset 0 0 0 1.5px var(--linea)}#dd button.ok{background:var(--medio);box-shadow:none}#dd button[aria-pressed=true]{background:var(--papel);color:var(--tinta);box-shadow:none}
+.dia{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:start}.dia p{margin-top:14px;font-size:18px}@media(max-width:680px){.dia{grid-template-columns:minmax(0,1fr)}.dia .c{width:200px;margin:auto}}
+</style>
+<main id="v-siete" hidden><section class="b"><div class="in"><h1>Siete días con vos</h1><p style="margin-top:14px">Uno por día. Si te salteás alguno, seguís donde quedaste.</p><div id="dd"></div><div class="dia"><span class="c"><img id="di" alt=""></span><div><p class="chico" id="dn" style="margin:0 0 6px;font-size:16px"></p><h2 id="dh"></h2><div id="dt"></div></div></div></div></section>
+<section class="b papel"><div class="in"><h2>El ejercicio de hoy</h2><p id="de" style="margin:14px 0 26px;font-size:19px"></p><p style="font:italic 27px/1.3 Cardo,serif;margin-bottom:26px" id="df"></p><button data-pdf="siete" style="background:var(--medio);color:#fff">Descargar el cuaderno en PDF</button> <button id="ok" style="background:var(--bg);color:#fff"></button></div></section></main>
+<main id="v-mensaje" hidden></main>
+<footer class="b" style="background:var(--hondo);padding-block:24px"><p class="chico in">Tarot del Hechicero. Un espacio de reflexión: no predice el futuro ni reemplaza la atención de un profesional.</p></footer>
+<script>{
+const $=i=>document.getElementById(i),D='<span class="c"><svg aria-hidden="true"><use href="#dorso"/></svg></span>',img=(c)=>`<span class="c"><img src="../img/${c.id}.jpg" alt="${c.n}"></span>`;
+nuevo=()=>({g:null,t:[null,null,null,null,null],d:0,ok:[]});let S=nuevo(),K='soltar',X,C;
+const sv=()=>{try{localStorage.setItem('tirada-'+K,JSON.stringify(S))}catch{}};
+fetch('../t/indice.json').then(r=>r.json()).then(I=>{
+const by=i=>C.find(c=>c.id===i),az=no=>{const l=C.filter(c=>!no.includes(c.id));return l[Math.floor(Math.random()*l.length)].id};
+const tirada=()=>{const k=S.t.filter(Boolean).length;$('ti').textContent=k==5?'Están las cinco. Leelas despacio, de a una.':k?'Tu primera carta ya está. Tocá las demás cuando estés lista.':'Respirá y tocá la primera carta.';
+$('cinco').innerHTML=X.pos.map((p,i)=>`<button data-i="${i}" aria-label="${p}">${S.t[i]?img(by(S.t[i])):D}<span class="t">${p}</span></button>`).join('');
+$('lecs').hidden=!k;$('fin').hidden=k<5;$('ll').innerHTML=S.t.map((c,i)=>c?`<div class="lec" id="l${i}">${img(by(c))}<div><p class="chico" style="margin:0">${X.pos[i]}</p><h3>${by(c).n}</h3><p>${by(c).t[i]}</p></div></div>`:'').join('')};
+$('cinco').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;if(!S.t[i]){S.t[i]=az(S.t.filter(Boolean));sv();tirada()}else $('l'+i).scrollIntoView({behavior:'smooth',block:'center'})};
+$('nt').onclick=()=>{S.t=[null,null,null,null,null];sv();tirada();scrollTo(0,0)};
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText(S.t.map((c,i)=>`${X.pos[i]}: ${by(c).n}\n${by(c).t[i]}`).join('\n\n'));$('cp').textContent='Copiada'}catch{$('cp').textContent='No se pudo copiar'}};
+const dia=()=>{const d=X.dias[S.d];$('dd').innerHTML=X.dias.map((_,i)=>`<button data-i="${i}" aria-pressed="${i==S.d}" aria-label="Día ${i+1}${S.ok.includes(i)?', hecho':''}" class="${S.ok.includes(i)?'ok':''}">${i+1}</button>`).join('');$('di').src=`../img/${d.id}.jpg`;$('di').alt=d.n;$('dn').textContent=`Día ${S.d+1}: ${d.n}`;$('dh').textContent=d.h;$('dt').innerHTML=d.t.map(p=>`<p>${p}</p>`).join('');$('de').textContent=d.e;$('df').textContent=`«${d.f}»`;$('ok').textContent=S.ok.includes(S.d)?'Hecho. Marcar como pendiente':'Ya lo hice'};
+$('dd').onclick=e=>{const b=e.target.closest('button');if(b){S.d=+b.dataset.i;sv();dia()}};
+$('ok').onclick=()=>{S.ok=S.ok.includes(S.d)?S.ok.filter(x=>x!=S.d):[...S.ok,S.d];sv();dia()};
+let L={};try{L=JSON.parse(localStorage.getItem('llaves')||'{}')}catch{}
+const hex=h=>Uint8Array.from(h.match(/../g).map(x=>parseInt(x,16)));
+const abre=async(a,h)=>{const d=new Uint8Array(await fetch('enc/'+a).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}));const k=await crypto.subtle.importKey('raw',hex(h),'AES-GCM',false,['decrypt']);return crypto.subtle.decrypt({name:'AES-GCM',iv:d.slice(0,12)},k,d.slice(12))};
+const lee=async(a,h)=>JSON.parse(new TextDecoder().decode(await abre(a,h)));const mem={};
+const casa=mal=>{const T=I.filter(m=>L[m.k+'-tirada']||L[m.k+'-siete']);$('mt').textContent=mal?'Este link no abre':T.length?'Tu espacio':'Entrá desde el mail de tu compra';
+$('mp').textContent=mal?'Copialo entero desde el mail de tu compra y probá de nuevo. Si sigue sin abrir, escribinos y lo resolvemos.':T.length?'Lo que elegiste para vos. Guardá el mail: con ese link volvés cuando quieras.':'Ahí está el link que abre tu lectura.';
+$('doce').innerHTML=T.map(m=>`<a href="#${m.k}-${L[m.k+'-tirada']?'tirada':'siete'}" style="background:linear-gradient(120deg,${m.col[0]},${m.col[2]})"><span class="c"><img src="../img/${m.carta}.jpg" alt=""></span><span><h3>${m.n}</h3><p>${m.titular}</p></span></a>`).join('')};
+document.querySelectorAll('[data-pdf]').forEach(b=>b.onclick=async()=>{const t=b.dataset.pdf,x=b.textContent;b.textContent='Preparando el PDF…';try{const u=URL.createObjectURL(new Blob([await abre(`${K}-${t}-pdf`,L[K+'-'+t])],{type:'application/pdf'}));const a=document.createElement('a');a.href=u;a.download=`${X.n} - ${t=='tirada'?'La tirada':'Siete dias con vos'}.pdf`;document.body.append(a);a.click();a.remove();b.textContent=x}catch{b.textContent='No se pudo bajar. Tocá para reintentar'}});
+const ver=async()=>{let mal=false,p=location.hash.slice(1).split('-'),h=p[p.length-1];
+if(/^[0-9a-f]{32}$/.test(h)){const pr=p.slice(0,-1).join('-');try{if(pr=='pack')Object.assign(L,await lee('pack',h));else{await lee(pr,h);L[pr]=h}try{localStorage.setItem('llaves',JSON.stringify(L))}catch{}history.replaceState(null,'','#'+(pr=='pack'?'temas':pr));p=location.hash.slice(1).split('-')}catch{mal=true;p=['']}}
+let [k,v]=p,pr=k+'-'+v;if(!L[pr]){k='';v='temas'}
+if(k){try{X=mem[pr]||(mem[pr]=await lee(pr,L[pr]))}catch{k='';v='temas';mal=true}}
+if(k){K=k;C=X.cartas||[];S=nuevo();try{S=Object.assign(S,JSON.parse(localStorage.getItem('tirada-'+k)||'{}'))}catch{}['--bg','--hondo','--medio','--rosa'].forEach((n,i)=>document.documentElement.style.setProperty(n,X.col[i]));if(v=='tirada'){$('xn').textContent='Tu tirada: '+X.n;tirada()}else dia()}else casa(mal);
+$('nav').innerHTML=k?'<a href="#temas">Mi espacio</a>'+[['tirada','La tirada'],['siete','Siete días']].filter(x=>L[k+'-'+x[0]]).map(x=>`<a href="#${k}-${x[0]}"${x[0]==v?' aria-current="page"':''}>${x[1]}</a>`).join(''):'<a href="../">Tarot del Hechicero</a>';
+for(const x of['temas','tirada','siete'])$('v-'+x).hidden=x!=v;scrollTo(0,0)};
+addEventListener('hashchange',ver);ver()})}
+</script></body></html>
