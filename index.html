@@ -14,8 +14,8 @@ p{margin:0;max-width:62ch}img{display:block;max-width:100%}
 button,.bt{margin:4px 6px 4px 0;font:600 17px/1.25 Figtree,system-ui,sans-serif;min-height:50px;padding:13px 24px;border:0;border-radius:10px;background:var(--rosa);color:var(--hondo);cursor:pointer;text-decoration:none;display:inline-block;text-align:center}
 .ln{background:none;color:var(--papel);box-shadow:inset 0 0 0 1.5px var(--linea)}
 :focus-visible{outline:3px solid #fff;outline-offset:3px}[hidden]{display:none!important}
-nav{background:var(--hondo);display:flex;overflow-x:auto;padding:6px max(5vw,18px);gap:4px}
-nav a{flex:none;color:var(--suave);text-decoration:none;font-size:15px;padding:12px 12px;border-radius:8px}nav a[aria-current]{background:var(--medio);color:#fff}
+nav{background:var(--hondo);display:flex;overflow-x:auto;padding:6px max(4vw,12px);gap:2px}
+nav a{flex:none;color:var(--suave);text-decoration:none;font-size:15px;padding:12px clamp(7px,2vw,12px);border-radius:8px}nav a[aria-current]{background:var(--medio);color:#fff}
 .c{display:block;border-radius:9px;overflow:hidden;box-shadow:0 14px 30px #14020999;aspect-ratio:420/719;width:100%;background:var(--papel)}.c img,.c svg{width:100%;height:100%;object-fit:cover;display:block}
 .chico{font-size:15px;color:var(--suave)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -27,7 +27,7 @@ nav a{flex:none;color:var(--suave);text-decoration:none;font-size:15px;padding:1
 #doce{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:14px;margin-top:34px}
 #doce a{display:grid;grid-template-columns:84px minmax(0,1fr);gap:18px;align-items:center;padding:16px;border-radius:14px;color:#f8ead6;text-decoration:none;transition:transform .2s}#doce a:hover{transform:translateY(-4px)}#doce h3{font-size:27px}#doce p{font-size:15px;line-height:1.4;margin-top:6px}#doce .c{box-shadow:none;border-radius:6px}
 </style>
-<main id="v-temas"><section class="b" style="background:#1d1518"><div class="in"><h1>¿Qué te está pesando hoy?</h1><p style="margin-top:14px;font-size:19px">Elegí el tema que más se parece a lo que te pasa.</p><div id="doce"></div></div></section></main>
+<main id="v-temas"><section class="b" style="background:#1d1518"><div class="in"><h1>¿Qué te está pesando hoy?</h1><p style="margin-top:14px;font-size:19px">Elegí el tema que más se parece a lo que te pasa. La primera carta es gratis.</p><p style="margin-top:22px"><a class="bt ln" href="https://sucuchito.app/tarot-del-hechicero">Ver la tienda</a></p><div id="doce"></div><div style="margin-top:44px"><h2>¿Querés ver todo junto?</h2><p style="margin:12px 0 20px">En la tienda están las tiradas completas, los procesos de siete días y el pack con los doce temas.</p><a class="bt" href="https://sucuchito.app/tarot-del-hechicero">Ir a la tienda</a></div></div></section></main>
 <style>
 #mesa{display:flex;justify-content:center;margin:clamp(26px,5vw,44px) 0;gap:clamp(10px,3vw,26px)}
 #mesa button{margin:0;padding:0;background:none;width:min(27vw,190px);border-radius:9px;transition:transform .25s}#mesa button:nth-child(1){transform:rotate(-5deg)}#mesa button:nth-child(3){transform:rotate(5deg)}#mesa button:hover{transform:translateY(-10px)}
@@ -96,7 +96,7 @@ let TI={};fetch('tienda.json').then(r=>r.json()).then(x=>{TI=x;links()}).catch((
 const links=()=>document.querySelectorAll('[data-m]').forEach((b,i)=>{const p=i==2?'pack':K+'-'+['tirada','siete'][i];b.onclick=()=>{if(TI[p])location.href=TI[p];else $('av').textContent='Muy pronto vas a poder comprarlo acá.'}});
 const ver=async()=>{let [k,v]=location.hash.slice(1).split('-');if(!I.some(m=>m.k==k)){k='';v='temas'}else if(v!='venta')v='carta';
 if(k){X=mem[k]||(mem[k]=await fetch(`t/${k}.json`).then(r=>r.json()));K=k;C=X.cartas;S=nuevo();try{S=Object.assign(S,JSON.parse(localStorage.getItem('tirada-'+k)||'{}'))}catch{}['--bg','--hondo','--medio','--rosa'].forEach((n,i)=>document.documentElement.style.setProperty(n,X.col[i]));pone();gratis();links()}
-$('nav').innerHTML=k?`<a href="#temas">Todos los temas</a><a href="#${k}-carta"${v=='carta'?' aria-current="page"':''}>Mi carta</a><a href="#${k}-venta"${v=='venta'?' aria-current="page"':''}>${X.n} completo</a>`:'<a href="#temas" aria-current="page">Tarot del Hechicero</a>';
+$('nav').innerHTML=(k?`<a href="#temas">Temas</a><a href="#${k}-carta"${v=='carta'?' aria-current="page"':''}>Mi carta</a><a href="#${k}-venta"${v=='venta'?' aria-current="page"':''}>${X.n} completo</a>`:'<a href="#temas" aria-current="page">Tarot del Hechicero</a>')+'<a href="https://sucuchito.app/tarot-del-hechicero" style="margin-left:auto;font-weight:600;color:#fff">Tienda</a>';
 for(const x of['temas','carta','venta'])$('v-'+x).hidden=x!=v;scrollTo(0,0)};
 addEventListener('hashchange',ver);ver()})}
 </script></body></html>
